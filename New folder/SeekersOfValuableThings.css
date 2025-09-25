@@ -1,0 +1,88 @@
+.backgroundimage {
+  background-image: url(./myprojectimage.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+  text-align: center;
+}
+
+.heading1 {
+  font-family: 'Cinzel', serif;
+  color: #fdf6e3;
+  text-shadow: 2px 2px 4px #3e2f1c;
+  font-size: 60px;
+  margin: 0;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 30px 40px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: #fdf6e3;
+  font-family: 'Spectral', serif;
+}
+
+.login-card h2 {
+  font-family: 'Cinzel', serif;
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #fdf6e3;
+  text-shadow: 1px 1px 2px #3e2f1c;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #f4e9d8;
+  color: #2f1c0a;
+  font-family: 'Spectral', serif;
+  font-size: 15px;
+  outline: none;
+}
+
+.login-card button {
+  background-color: #a67c52;
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Cinzel', serif;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-card button:hover {
+  background-color: #8b5e3c;
+}
+
+.login-card .small-text {
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 12px;
+  font-size: 15px;
+  color: #eee1c9;
+}
+.sub-btn{
+  width:100%;
+}
